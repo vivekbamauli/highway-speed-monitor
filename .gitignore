@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Database files
+*.db
+
+# Secrets
+.env
+*.key
+
+# PDFs and QR codes generated
+*.pdf
+*_qr.png
+
+# IDE metadata
+.vscode/
+.idea/
+
+# Logs
+*.log
